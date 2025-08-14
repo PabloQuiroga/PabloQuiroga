@@ -5,7 +5,6 @@
 🚀 Apasionado por aprender y optimizar código, con especial interés en:
 - Android (Java, Kotlin)
 - Spring Framework
-- Hibernate & JDBC
 - APIs REST
 - Arquitecturas limpias (Clean Architecture, MVVM)
 
