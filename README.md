@@ -22,9 +22,10 @@
 ---
 
 ## 📌 Proyectos Destacados
+- **[ChallengeAcelerator](https://github.com/PabloQuiroga/ChallengeAcelerator)** → Android challenge acelerator build in Kotlin with MVVM Architecture.
 - **[RestServiceBase](https://github.com/PabloQuiroga/RestServiceBase)** → Servicio REST básico en Java con Spring Boot.
 - **[Notepad](https://github.com/PabloQuiroga/notepad)** → Editor de texto simple en Java.
-- **[Pruebas Spring](https://github.com/PabloQuiroga/pruebas_Spring)** → Ejercicios y ejemplos con Spring Framework.
+- **[QuarkusDemo](https://github.com/PabloQuiroga/QuarkusDemo)** → Demo para pruebas en Quarkus con Java.
 
 ---
 
