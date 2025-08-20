@@ -25,6 +25,7 @@
 - **[RestServiceBase](https://github.com/PabloQuiroga/RestServiceBase)** → Servicio REST básico en Java con Spring Boot.
 - **[Notepad](https://github.com/PabloQuiroga/notepad)** → Editor de texto simple en Java.
 - **[QuarkusDemo](https://github.com/PabloQuiroga/QuarkusDemo)** → Demo para pruebas en Quarkus con Java.
+- **[BasicsJava](https://github.com/PabloQuiroga/BasicsJava)** → Ejemplos y practicas de repaso Java
 
 ---
 
