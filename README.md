@@ -21,6 +21,7 @@
 ---
 
 ## 📌 Proyectos Destacados
+- **[DemoUsersFull](https://github.com/PabloQuiroga/DemoUsersFull)** → API REST para gestión de usuarios dockerizado. Frontend consumidor: App Android nativa. 
 - **[ChallengeAcelerator](https://github.com/PabloQuiroga/ChallengeAcelerator)** → Android challenge acelerator build in Kotlin with MVVM Architecture.
 - **[RestServiceBase](https://github.com/PabloQuiroga/RestServiceBase)** → Servicio REST básico en Java con Spring Boot.
 - **[Notepad](https://github.com/PabloQuiroga/notepad)** → Editor de texto simple en Java.
